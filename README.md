@@ -81,3 +81,4 @@ given, the tool instead reports general resume health.
 - Uploaded files are parsed in-memory and deleted from disk immediately after
   text extraction — nothing is stored except the scan result metadata.
 - Max upload size is 5MB; supported formats are PDF, DOC, DOCX, TXT.
+"# resume-scanner" 
