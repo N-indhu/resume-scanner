@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F5F7FA;
+  background-image:
+    linear-gradient(rgba(47, 111, 237, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 111, 237, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #1A2332;
+}
+
+::selection {
+  background: #FFB020;
+  color: #1A2332;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scanline {
+    animation: none !important;
+  }
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #2F6FED;
+  outline-offset: 2px;
+}
